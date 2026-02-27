@@ -1,0 +1,10 @@
+C:\DIEGO ASHER 25121\examen parcial\examen parcial\bin\Debug\examen parcial.exe.config
+C:\DIEGO ASHER 25121\examen parcial\examen parcial\bin\Debug\examen parcial.exe
+C:\DIEGO ASHER 25121\examen parcial\examen parcial\bin\Debug\examen parcial.pdb
+C:\DIEGO ASHER 25121\examen parcial\examen parcial\obj\Debug\examen parcial.csprojAssemblyReference.cache
+C:\DIEGO ASHER 25121\examen parcial\examen parcial\obj\Debug\examen_parcial.Form1.resources
+C:\DIEGO ASHER 25121\examen parcial\examen parcial\obj\Debug\examen_parcial.Properties.Resources.resources
+C:\DIEGO ASHER 25121\examen parcial\examen parcial\obj\Debug\examen parcial.csproj.GenerateResource.cache
+C:\DIEGO ASHER 25121\examen parcial\examen parcial\obj\Debug\examen parcial.csproj.CoreCompileInputs.cache
+C:\DIEGO ASHER 25121\examen parcial\examen parcial\obj\Debug\examen parcial.exe
+C:\DIEGO ASHER 25121\examen parcial\examen parcial\obj\Debug\examen parcial.pdb
